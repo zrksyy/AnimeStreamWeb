@@ -12,8 +12,18 @@ import cors from "cors";
 const { PORT } = appConfig;
 const app = express();
 
-app.use(cors());
+// Production CORS: set CORS_ORIGINS to a comma-separated allowlist; empty = allow all.
+const corsOrigins = (process.env.CORS_ORIGINS ?? "")
+  .split(",")
+  .map((origin) => origin.trim())
+  .filter(Boolean);
+app.use(cors(corsOrigins.length ? { origin: corsOrigins } : {}));
+
 app.use(clientCache(1));
+
+app.get("/health", (req, res) => {
+  res.json({ statusCode: 200, statusMessage: "OK", message: "", data: { status: "ok" } });
+});
 
 app.get("/", (req, res) => {
   const routes: IRouteData[] = [
