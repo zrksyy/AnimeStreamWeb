@@ -1,0 +1,25 @@
+export const demoAnimeSources = {
+  21087: {
+    animeId: 21087,
+    title: 'One-Punch Man',
+    episodeCount: 12,
+    provider: 'youtube',
+    providerType: 'embed',
+    channel: 'Muse Asia',
+    channelUrl: 'https://www.youtube.com/@MuseAsia',
+    episodes: {
+      1: 'VvK6UZWNU2Q',
+      2: '2Zk1-G8k66w',
+      3: 'r6cxwSmwe4A',
+      4: 'kH9UhKC42xw',
+      5: 'TByW5-HDYTA',
+      6: '3RTjyB_QqvU',
+      7: 'BwQoGQaI-4Y',
+      8: 'y9N5hShzmI4',
+      9: '4G7k3UFsl4c',
+      10: 'GhhnJ_6-dC4',
+      11: 'E15JNW6We1M',
+      12: 'OtAWpwC2t7I',
+    },
+  },
+}
